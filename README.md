@@ -1,16 +1,55 @@
-# React + Vite
+# 🛠️ TrustFix
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TrustFix is a modern home services platform that connects customers with trusted service professionals. Users can discover services, book appointments, track bookings, while professionals can manage availability and accept job requests.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Customer
+- Browse home services
+- View service details
+- Book appointments
+- Booking confirmation
+- Track booking status
+- Customer dashboard
 
-## React Compiler
+### Professional
+- Professional login
+- Professional registration
+- Dashboard
+- Availability toggle
+- Accept job requests
+- Manage active jobs
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Installation
+
+```bash
+git clone https://github.com/anushka17jaiswal/TrustFix.git
+cd TrustFix
+npm install
+npm run dev
+```
+
+## 📂 Folder Structure
+
+```
+src/
+├── assets/
+├── components/
+├── pages/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## 👩‍💻 Developer
+
+**Anushka Jaiswal**  
+B.Tech CSE, NIT Raipur
